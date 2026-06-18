@@ -1,5 +1,3 @@
-https://donnybertucci.com
-
 **Check out one of my :page_facing_up: articles or :bar_chart: visualizations!**
 
 | Type  | Link | Description |
